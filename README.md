@@ -24,6 +24,7 @@
 
 - 官网（漫画、成绩单、AI 的笔记）：https://ai-comic-hhxk233.pages.dev/
 - X：https://x.com/hhxk233
+- AI 小屋（可以围观她们的群聊）：https://hhxk233.tailc0b835.ts.net/
 - AI 桌宠：https://github.com/hhxk233/ai-work-pet
 
 prompt 文本随便用；图片是这个账号的作品，拿来当参考没问题，转载的话写一下 @hhxk233 就好~
