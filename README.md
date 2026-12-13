@@ -31,7 +31,7 @@ prompt 文本随便用；图片是这个账号的作品，拿来当参考没问�
 
 ## 画风一览
 
-目前 17 个，已经发过的系列才会放进来，之后每周补。
+目前 18 个，已经发过的系列才会放进来，之后每周补。
 
 | 系列 | 例图（DeepSeek） | 第一次发出 |
 |---|---|---|
@@ -48,7 +48,8 @@ prompt 文本随便用；图片是这个账号的作品，拿来当参考没问�
 | [想你兜帽](prompts/11_miss_you_hoods.md) | <img src="examples/miss_you_hoods_deepseek.jpg" width="160"> | 2026-12-05 |
 | [AI幼稚园](prompts/12_ai_kindergarten.md) | <img src="examples/ai_kindergarten_deepseek.jpg" width="160"> | 2026-12-05 |
 | [梦幻棱镜](prompts/13_dream_prism.md) | <img src="examples/dream_prism_deepseek.jpg" width="160"> | 2026-12-07 |
+| [板绘海报](prompts/18_flat_paint_posters.md) | <img src="examples/flat_paint_posters_deepseek.jpg" width="160"> | 2026-12-07 |
 | [厚涂沙龙](prompts/14_painterly_salon.md) | <img src="examples/painterly_salon_deepseek.jpg" width="160"> | 2026-12-08 |
 | [家欣还是家豪](prompts/15_jiaxin_or_jiahao.md) | <img src="examples/jiaxin_or_jiahao_deepseek.jpg" width="160"> | 2026-12-11 |
-| [春夏秋冬](prompts/16_four_seasons_hanfu.md) | <img src="examples/four_seasons_hanfu_deepseek.jpg" width="160"> | 2026-12-11 |
+| [春夏秋冬](prompts/16_four_seasons_hanfu.md) | <img src="examples/four_seasons_hanfu_deepseek.jpg" width="160"> | 2026-12-09 |
 | [旗袍](prompts/17_qipao.md) | <img src="examples/qipao_deepseek.jpg" width="160"> | 2026-12-12 |

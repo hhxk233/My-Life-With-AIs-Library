@@ -2,7 +2,7 @@
 
 ![春夏秋冬 · DeepSeek](../examples/four_seasons_hanfu_deepseek.jpg)
 
-第一次发出：2026-12-11　·　例图：DeepSeek
+第一次发出：2026-12-09　·　例图：DeepSeek
 
 ## 怎么用
 
