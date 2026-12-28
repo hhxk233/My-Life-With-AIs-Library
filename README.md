@@ -31,7 +31,7 @@ prompt 文本随便用；图片是这个账号的作品，拿来当参考没问�
 
 ## 会动的
 
-- [让头像动起来（循环动图）](motion/01_loops.md)：8 条 prompt
+- [让头像动起来（循环动图）](motion/01_loops.md)：10 条 prompt
 - [住在桌上的小人（实拍感小短片）](motion/02_real_scene_shorts.md)：7 条 prompt
 
 ## 画风一览

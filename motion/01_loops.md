@@ -78,3 +78,19 @@ Hand-drawn anime avatar of a purple cat-eared girl with one pink-red eye on the 
 ```text
 Hand-drawn anime avatar of a purple-haired girl with a teal ring hair ornament. She laughs, sways her head left and right to a rhythm, blinks once; the side ponytail swings. Then she returns to exactly the starting pose. Seamless loop, locked camera, no zoom, whole head stays inside the frame. Keep the same flat hand-drawn line art, colours, hair ornaments, eye colours and plain off-white background; the surrounding doodles only wiggle slightly. The small signature stays still. No new objects.
 ```
+
+### doodle_glm
+
+[发出来的样子](https://x.com/hhxk233/status/2137175414175043857)
+
+```text
+Hand-drawn anime avatar of a black wolf-eared girl with a sleep mask on her forehead. Drowsy, her head nods down slightly, the wolf ears twitch, she blinks awake with the same faint smile; the bells swing. Then she returns to exactly the starting pose. Seamless loop, locked camera, no zoom, whole head stays inside the frame. Keep the same flat hand-drawn line art, colours, hair ornaments, eye colours and plain off-white background; the surrounding doodles only wiggle slightly. The small signature stays still. No new objects.
+```
+
+### doodle_qwen
+
+[发出来的样子](https://x.com/hhxk233/status/2137213163338707362)
+
+```text
+Hand-drawn anime avatar of a lavender-haired girl with a tilted hat. Gentle smile, she nods politely, closes her eyes for a moment and opens them; the braid, the hat tassel and the earrings swing softly. Then she returns to exactly the starting pose. Seamless loop, locked camera, no zoom, whole head stays inside the frame. Keep the same flat hand-drawn line art, colours, hair ornaments and eye colours. The background and its few small doodles stay exactly as in the first frame: no new lines, scribbles, sparkles or objects ever appear. The small signature stays still.
+```
